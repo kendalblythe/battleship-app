@@ -15,7 +15,7 @@
   },
   "devDependencies": {
     "@thelabnyc/typed-scss-modules": "8.2.4",
-    "@trivago/prettier-plugin-sort-imports": "6.0.2",
+    "@trivago/prettier-plugin-sort-imports": "6.0.3",
     "concurrently": "10.0.6",
     "eslint": "10.13.0",
     "husky": "9.1.7",
@@ -24,6 +24,11 @@
     "sass": "1.106.1",
     "turbo": "2.11.10",
     "typescript": "6.0.3"
+  },
+  "resolutions": {
+    "glob": "14.0.6",
+    "minimatch": "11.0.10",
+    "tar": "8.0.2"
   },
   "lint-staged": {
     "apps/**/*.{js,ts,jsx,tsx}": [
